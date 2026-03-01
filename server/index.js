@@ -6,8 +6,11 @@ import route from "./routes/userRoute.js";
 import cors from "cors";
 
 const app = express();
-app.use(bodyParser.json());
 app.use(cors());
+app.use(bodyParser.json());
+app.use(express.json());
+app.use("/uploads", express.static("uploads"));
+
 dotenv.config();
 
 const PORT = process.env.PORT || 7000;

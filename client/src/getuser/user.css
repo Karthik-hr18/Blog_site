@@ -22,4 +22,21 @@
 }
 .actionButtons button {
   margin: 0 10px;
+
 }
+
+  .buttons-row {
+  display: flex;
+  gap: 12px;              /* space between buttons */
+  justify-content: center; /* left | center | right | space-between */
+  align-items: center;
+}
+.navbar{
+    position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+
